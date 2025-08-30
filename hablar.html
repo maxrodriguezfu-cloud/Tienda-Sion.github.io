@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contáctanos</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="imagenes/sion.jpg" type="image/x-icon" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background-color: deepskyblue;
+        font-family: sans-serif;
+      }
+
+      fieldset {
+        background-color: #fff;
+        padding: 20px;
+        max-width: 300px;
+        margin: 30px auto;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      .volver {
+        display: inline-block;
+        padding: 10px 20px;
+        background-color: orange;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        font-weight: bold;
+        font-size: 20px;
+        margin: 30px 0 0 30px; /* margen superior y margen izquierdo */
+      }
+
+      .boton {
+        display: inline-block;
+        padding: 10px 20px;
+        background-color: orange;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        font-weight: bold;
+      }
+
+      .header {
+        background-color: #dd5719;
+        padding: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 10px;
+        width: 100%;
+      }
+
+      .sionimg {
+        width: 100px;
+        height: auto;
+        border-radius: 10px;
+      }
+
+      .form {
+        flex: 1;
+        max-width: 300px;
+      }
+
+      .form input {
+        width: 100%;
+        padding: 10px 10px;
+        border-radius: 5px;
+        border: none;
+        font-size: 15px;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+        font-size: 15px;
+      }
+
+      .button-container img {
+        width: 30px;
+        height: 30px;
+        cursor: pointer;
+        border-radius: 10px;
+      }
+
+      .linea {
+        height: 2px;
+        background-color: black;
+        border: none;
+        margin: 0;
+      }
+
+      section {
+        background-color: #fff;
+        padding: 20px;
+        max-width: 300px;
+        margin: 30px auto;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        font-family: sans-serif;
+      }
+
+      section h2 {
+        color: #ffa500;
+        font-size: 1.4rem;
+        margin-bottom: 15px;
+        border-left: 4px solid #ffa500;
+        padding-left: 8px;
+        text-transform: uppercase;
+      }
+
+      section p {
+        margin: 10px 0;
+        font-size: 1rem;
+        color: #222;
+        text-decoration: underline #ffa500;
+      }
+
+      section p strong {
+        display: block;
+        font-weight: bold;
+        margin-bottom: 4px;
+      }
+
+      section a {
+        display: inline-block;
+        background-color: #2d30c4;
+        color: white;
+        padding: 20px 20px;
+        text-decoration: none;
+        border-radius: 4px;
+        font-weight: bold;
+        margin-top: 160px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+        transition: background-color 0.3s ease;
+      }
+
+      .form {
+        flex: 1;
+        max-width: 300px;
+      }
+
+      .form input {
+        width: 100%;
+        padding: 8px 10px;
+        border-radius: 5px;
+        border: none;
+        font-size: 14px;
+      }
+
+      .header2 {
+        background-color: #7c7572;
+        padding: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .sionimg2 {
+        display: flex;
+        width: 300px;
+        height: auto;
+        border-radius: 10px;
+        margin-top: 0px;
+        margin-left: 200px;
+      }
+
+      .liulti {
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+        font-size: 15px;
+        text-align: left;
+      }
+
+      fieldset,
+      section {
+        background: #2196f3; 
+        padding: 24px;
+        max-width: 350px;
+        margin: 30px auto;
+        border-radius: 16px;
+        box-shadow: 0 6px 18px rgba(33, 150, 243, 0.15);
+        border: none;
+        color: #fff;
+        font-family: 'Segoe UI', sans-serif;
+      }
+
+      section h2 {
+        color: #fff;
+        font-size: 1.5rem;
+        margin-bottom: 18px;
+        border-left: 5px solid #ffa500;
+        padding-left: 10px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+
+      section p,
+      .form p {
+        margin: 12px 0;
+        font-size: 1.05rem;
+        color: #fff;
+        text-decoration: none;
+      }
+
+      section p strong,
+      .form p {
+        display: block;
+        font-weight: bold;
+        margin-bottom: 4px;
+        color: #ffa500;
+      }
+
+      section a,
+      .form button {
+        display: inline-block;
+        background-color: #ffa500;
+        color: #fff;
+        padding: 12px 24px;
+        text-decoration: none;
+        border-radius: 8px;
+        font-weight: bold;
+        margin-top: 18px;
+        box-shadow: 0 4px 8px rgba(33, 150, 243, 0.15);
+        transition: background 0.3s;
+        border: none;
+        cursor: pointer;
+        font-size: 1rem;
+      }
+
+      section a:hover,
+      .form button:hover {
+        background: #ff7f00;
+      }
+
+      .field {
+        width: 100%;
+        padding: 10px;
+        border-radius: 6px;
+        border: none;
+        margin-bottom: 10px;
+        font-size: 1rem;
+        background: #e3f2fd;
+        color: #222;
+        box-shadow: 0 2px 6px rgba(33, 150, 243, 0.08);
+      }
+
+      .contenedor-flex {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 20px;
+        max-width: 800px;
+        margin: 0 auto;
+      }
+
+      .fieldset {
+        max-width: 300px;
+        width: 100%;
+      }
+
+      @media (max-width: 900px) {
+  .container {
+    max-width: 98vw;
+    padding: 5px;
+  }
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 12px;
+  }
+  .items {
+    height: auto;
+    padding: 6px;
+  }
+  h1 {
+    font-size: 2rem;
+    margin-bottom: 12px;
+  }
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 10px;
+  }
+  .sionimg {
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .form {
+    max-width: 100%;
+    width: 100%;
+  }
+  .button-container {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    max-width: 100vw;
+    padding: 2px;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .items img {
+    height: 100px;
+  }
+  .header {
+    flex-direction: column;
+    align-items: center;
+    padding: 8px;
+  }
+  .sionimg {
+    width: 70px;
+    margin-bottom: 8px;
+  }
+  h1 {
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+  }
+  .header2 {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 25px 5px;
+  }
+  .sionimg2 {
+    width: 70px;
+    margin-bottom: 8px;
+  }
+  .ululti {
+    gap: 8px;
+  }
+  .liulti {
+    font-size: 14px;
+    width: 100%;
+    padding: 4px 0;
+  }
+}
+    </style>
+  </head>
+
+  <header class="header">
+    <a href="index.html">
+      <img class="sionimg" src="imagenes/sion.jpg" alt="Logo Tienda Sion" />
+    </a>
+
+    <form class="form" id="search-form">
+      <input type="text" id="search-input" placeholder="Busca..." />
+    </form>
+
+    <nav class="nav-links">
+      <a href="mas.html">Electricos</a>
+      <a href="mas.html">Herramientas</a>
+      <a href="mas.html">Maquinas</a>
+      <a href="mas.html">Otros</a>
+      <a href="mas.html">Ofertas</a>
+    </nav>
+
+    <div class="button-container">
+      <a href="hablar.html">
+        <img src="imagenes/telefono.png" alt="Contacto" />
+      </a>
+    </div>
+  </header>
+
+  <hr class="linea" />
+
+  <br>
+
+  <body>
+      <div class="body">
+    <div class="volver">
+      <a href="index.html" class="boton">Volver <br>al inicio</a>
+    </div>
+
+  <div class="contenedor-flex">
+  <fieldset>
+    <section>
+      <h2>Local principal</h2>
+      <hr class="linea1" />
+      <p>
+        <strong>Dirección</strong>
+        Carrera 14 # 13-9
+      </p>
+      <br />
+      <p>
+        <strong>Teléfono</strong>
+        322 669 9289 
+      </p>
+      <br />
+      <p>
+        <strong>Celular</strong>
+        322 669 9289
+      </p>
+      <p>
+        <a
+          href="https://www.google.com/maps/place/Cl.+14+%2313-9,+Gaira,+Santa+Marta,+Magdalena/@11.1892993,-74.2245465,17z/data=!3m1!4b1!4m5!3m4!1s0x8ef458ab348a9e3b:0x53130bdd9c5d0741!8m2!3d11.1892993!4d-74.2219716?entry=ttu&g_ep=EgoyMDI1MDYyOS4wIKXMDSoASAFQAw%3D%3D"
+          target="_blank"
+        >
+          Ver en mapa
+        </a>
+      </p>
+    </section>
+  </fieldset>
+
+  <fieldset class="fieldset">
+    <form class="form">
+      <p class="p">Nombre de pila</p>
+      <input type="text" class="field" required placeholder="Nombre"> <br/>
+      <p class="p">Apellido (Opcional)</p>
+      <input type="text"  class="field" placeholder="Apellido"> <br/>
+      <p class="p">Correo electronico</p>
+      <input type="email"  class="field" required placeholder="Correo"> <br/>
+      <p class="p">Contraseña</p>
+      <input type="password"  class="field" required placeholder="Contraseña"> <br/>
+      <p class="p">Fecha de nacimiento</p>
+      <input type="date" class="field" required> <br/>
+      <br>
+      <button class="buttom">Enviar datos</button>
+    </form>
+  </fieldset>
+</div>
+  </div>
+
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+
+    <hr class="linea" />
+
+    <header class="header2">
+      <a href="index.html"
+        ><img
+          class="sionimg2"
+          src="imagenes/sion copy.jpg"
+          alt="Logo Tienda Sion"
+      /></a>
+
+    <ul class="ululti">
+      <li><a class="liulti" href="https://wa.me/3226699289?text=Hola,%20estoy%20interesado%20en%20tus%20productos">Contacto WhatsApp</a></li>
+      <li><a class="liulti" href="enlace.html">Metodos de pago</a></li>
+      <li><a class="liulti" href="enlace.html">Metodos de envio</a></li>
+      <li><a class="liulti" href="enlace.html">Preguntas frecuentes</a></li>
+    </ul>
+
+  </body>
+</html>
